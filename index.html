@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buon Natale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calmo, essenziale, affettuoso: un biglietto di uno studio di design scritto a casa.
+   IDEA: il cartellino dell'oggetto; la pagina documenta il regalo come un disegno tecnico, poi lo apre.
+   PICTURE: il portachiavi col nome, e il telefono che si avvicina: le onde NFC e la pagina che si apre.
+   COLOUR and TYPE: gesso #F3F2EF, inchiostro, pietra; arancione Usted una sola volta (la stella). Instrument Sans + IBM Plex Mono; Ahsing solo sul portachiavi.
+   LAYOUT: colonna allineata a sinistra su griglia con filetti; nessun angolo arrotondato, nessuna ombra. */
+@font-face{font-family:"Ahsing";src:url(data:font/woff2;base64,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) format("woff2");font-display:block}
+:root{color-scheme:light dark;
+  --paper:light-dark(#F3F2EF,#141413);--raised:light-dark(#FFFFFF,#1D1D1B);--stone1:light-dark(#E6E4DF,#262624);
+  --stone3:light-dark(#C9C6BF,#3D3C39);--stone5:light-dark(#64625D,#A3A099);--ink:light-dark(#141413,#F3F2EF);
+  --onink:light-dark(#F3F2EF,#141413);--accent:#E35A1E;--key:#161615;--keyedge:#2c2c2a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Instrument Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.mono{font-family:"IBM Plex Mono",SFMono-Regular,Menlo,monospace}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+.txt{max-width:640px}
+section{padding:clamp(56px,9vw,112px) 0}
+section+section{border-top:1px solid var(--stone3)}
+.index{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--stone5)}
+/* hero */
+.hero{background:var(--stone1);padding:clamp(24px,5vw,56px) 0 0}
+.stage{position:relative;aspect-ratio:16/8;max-height:460px;margin:0 auto;max-width:900px}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.head{padding:clamp(28px,5vw,56px) 0 0}
+h1{font-weight:500;font-size:clamp(40px,7.5vw,72px);line-height:1;letter-spacing:-.03em;margin:0 0 14px;text-wrap:balance}
+.facts{margin:0}
+.lead{font-size:18px;line-height:1.55;margin:28px 0 0;max-width:640px}
+/* messaggio */
+.msg p{font-size:18px;line-height:1.6;margin:0 0 1em}
+.msg p.index{font-size:11px;margin-bottom:20px}
+.firma{margin-top:28px!important}
+.msg .forte{font-size:clamp(22px,3vw,28px);line-height:1.25;font-weight:500;letter-spacing:-.01em;margin:32px 0}
+/* foto */
+h2{font-weight:500;font-size:clamp(28px,4vw,36px);line-height:1.1;letter-spacing:-.02em;margin:10px 0 0}
+.gruppo{margin-top:48px}
+.gruppo h3{font-size:18px;font-weight:600;margin:0 0 4px}
+.griglia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+figure{margin:0}
+.foto{aspect-ratio:4/5;background:var(--stone1);display:grid;place-items:center;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{margin-top:8px}
+/* passi */
+.passi{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--stone3)}
+.passi li{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--stone3)}
+.passi b{font-weight:600}
+.idee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-top:48px}
+.idea{padding:18px 0;border-top:1px solid var(--stone3)}
+.idea h3{font-size:18px;font-weight:600;margin:0 0 4px}
+.idea p{margin:0;color:var(--stone5)}
+.nota{color:var(--stone5);font-size:14px;margin-top:32px}
+.leggi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-top:32px}
+.leggi div{padding:18px 0;border-top:1px solid var(--stone3)}
+.leggi h3{font-size:18px;font-weight:600;margin:0 0 4px}
+.leggi p{margin:0}
+footer{padding:40px 0 56px;border-top:1px solid var(--stone3)}
+/* alberi: decorazione natalizia, solo filetti */
+.alberi{display:block;width:100%;height:auto;margin-top:clamp(40px,6vw,72px)}
+/* animazione del tag */
+#telefono{animation:avvicina 7s cubic-bezier(.45,0,.2,1) infinite}
+.onda{opacity:0;animation:onda 7s linear infinite}
+.onda.b{animation-delay:.25s}.onda.c{animation-delay:.5s}
+#schermo-pagina{opacity:0;animation:apri 7s linear infinite}
+@keyframes avvicina{0%,8%{transform:translateX(210px)}30%,72%{transform:translateX(0)}92%,100%{transform:translateX(210px)}}
+@keyframes onda{0%,30%{opacity:0}34%{opacity:1}44%{opacity:0}48%{opacity:1}58%,100%{opacity:0}}
+@keyframes apri{0%,52%{opacity:0}58%,80%{opacity:1}86%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#telefono,.onda,#schermo-pagina{animation:none}.onda,#schermo-pagina{opacity:1}}
+@media(max-width:640px){.griglia{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.idee,.leggi{grid-template-columns:1fr}.passi li{grid-template-columns:52px 1fr}.stage{aspect-ratio:16/10}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="stage">
+      <svg viewBox="0 0 900 450" aria-label="Il portachiavi col nome: avvicinando il telefono si apre questa pagina">
+        <!-- anello -->
+        <circle cx="92" cy="225" r="46" fill="none" stroke="var(--stone5)" stroke-width="6"/>
+        <!-- portachiavi 76 x 32 mm, in scala -->
+        <g id="portachiavi">
+          <rect x="110" y="149" width="456" height="192" rx="96" fill="var(--key)"/>
+          <rect x="110.5" y="149.5" width="455" height="191" rx="95.5" fill="none" stroke="var(--keyedge)"/>
+          <circle cx="152" cy="245" r="15" fill="var(--stone1)"/>
+          <text id="tagnome" x="352" y="262" text-anchor="middle" font-family="Ahsing, Georgia, serif" font-size="66" fill="#F3F2EF">buon natale</text>
+          <!-- il chip, appena visibile -->
+          <circle cx="352" cy="245" r="70" fill="none" stroke="#3a3a37" stroke-dasharray="3 6"/>
+        </g>
+        <!-- onde -->
+        <g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="square">
+          <path class="onda" d="M592 205 q12 40 0 80"/>
+          <path class="onda b" d="M612 186 q22 59 0 118"/>
+          <path class="onda c" d="M632 167 q32 78 0 156"/>
+        </g>
+        <!-- telefono, sagoma tipo iPhone -->
+        <g id="telefono">
+          <!-- tasti laterali -->
+          <rect x="655" y="150" width="4" height="22" rx="2" fill="var(--ink)"/>
+          <rect x="655" y="186" width="4" height="40" rx="2" fill="var(--ink)"/>
+          <rect x="655" y="236" width="4" height="40" rx="2" fill="var(--ink)"/>
+          <rect x="805" y="196" width="4" height="58" rx="2" fill="var(--ink)"/>
+          <!-- scocca e schermo -->
+          <rect x="658" y="84" width="148" height="300" rx="30" fill="var(--ink)"/>
+          <rect x="665" y="91" width="134" height="286" rx="24" fill="var(--paper)"/>
+          <!-- dynamic island -->
+          <rect x="712" y="101" width="40" height="12" rx="6" fill="var(--ink)"/>
+          <g id="schermo-pagina">
+            <rect x="665" y="124" width="134" height="72" fill="var(--stone1)"/>
+            <rect x="684" y="152" width="70" height="16" rx="8" fill="var(--key)"/>
+            <rect x="677" y="210" width="96" height="10" fill="var(--ink)"/>
+            <rect x="677" y="228" width="70" height="10" fill="var(--ink)"/>
+            <rect x="677" y="252" width="108" height="5" fill="var(--stone5)"/>
+            <rect x="677" y="264" width="102" height="5" fill="var(--stone5)"/>
+            <rect x="677" y="276" width="86" height="5" fill="var(--stone5)"/>
+            <rect x="677" y="300" width="50" height="5" fill="var(--stone5)"/>
+          </g>
+          <!-- barra home -->
+          <rect x="707" y="364" width="50" height="4" rx="2" fill="var(--ink)" opacity=".85"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:0;border-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h1 id="titolo">Buon Natale.</h1>
+      <p class="index facts">Natale 2026 — Disegnato e stampato in 3D a Delft</p>
+      <p class="lead">Hai appena avvicinato il telefono al tuo portachiavi. Dentro c'è un piccolo chip NFC: è così che si è aperta questa pagina.</p>
+    </div>
+  </div>
+</section>
+
+<section class="msg">
+  <div class="wrap txt">
+    <div id="messaggio"></div>
+  </div>
+  <div class="wrap">
+    <svg class="alberi" viewBox="0 0 1000 120" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <g fill="none" stroke="var(--stone3)" stroke-width="1.5">
+        <line x1="0" y1="119" x2="1000" y2="119"/>
+        <path d="M120 119 L150 40 L180 119 M135 80 h30"/>
+        <path d="M210 119 L230 70 L250 119"/>
+        <path d="M760 119 L800 20 L840 119 M775 80 h50 M786 50 h28"/>
+        <path d="M860 119 L882 62 L904 119"/>
+      </g>
+      <path d="M800 6 l3.5 7.5 8 1 -6 5.5 1.8 8 -7.3 -4 -7.3 4 1.8 -8 -6 -5.5 8 -1z" fill="var(--accent)"/>
+    </svg>
+  </div>
+</section>
+
+<section id="foto">
+  <div class="wrap">
+    <p class="index">I nostri Natali</p>
+    <h2>Gli anni passati, tutti insieme.</h2>
+    <div id="gruppi"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap txt">
+    <p class="index">Il tuo chip</p>
+    <h2>Come riprogrammarlo</h2>
+    <p class="lead" style="margin-top:12px">Due minuti e un'app gratuita.</p>
+  </div>
+  <div class="wrap">
+    <ol class="passi">
+      <li><span class="index">Passo 1</span><span>Scarica <b>NFC Tools</b>: è gratis su App Store (iPhone) e Google Play (Android). Cercala per nome.</span></li>
+      <li><span class="index">Passo 2</span><span>Apri l'app, vai su <b>Scrivi</b>, poi <b>Aggiungi un record</b> e scegli cosa salvare: un link, un contatto, la rete Wi-Fi, un testo.</span></li>
+      <li><span class="index">Passo 3</span><span>Tocca <b>Scrivi</b> e appoggia il telefono sul portachiavi finché l'app conferma. Da quel momento, avvicinandolo, si apre la tua scelta.</span></li>
+    </ol>
+    <div class="idee">
+      <div class="idea"><h3>La tua canzone preferita</h3><p>Su Spotify: Condividi, Copia link, e salvalo come link.</p></div>
+      <div class="idea"><h3>Il Wi-Fi di casa</h3><p>Gli ospiti avvicinano il telefono e si collegano senza chiedere la password.</p></div>
+      <div class="idea"><h3>Un album di foto</h3><p>Il link a un album condiviso di Google Foto o iCloud.</p></div>
+      <div class="idea"><h3>Un numero da chiamare</h3><p>Se perdi le chiavi, chi le trova può contattarti. Chiunque le trovi, però, può leggerlo.</p></div>
+    </div>
+    <p class="nota txt">Quando lo riprogrammi, questa pagina non si apre più dal portachiavi. Se vuoi tenerla, salvala prima tra i preferiti.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="index">Senza app</p>
+    <h2>Come si legge</h2>
+    <div class="leggi">
+      <div><h3>iPhone</h3><p>Dall'iPhone XS in poi: schermo acceso, avvicina la parte alta del telefono e tocca la notifica che appare.</p></div>
+      <div><h3>Android</h3><p>Con l'NFC attivo, di solito lo è già: avvicina il retro del telefono e si apre da solo.</p></div>
+    </div>
+    <p class="nota txt">Se non legge, stacca un attimo il portachiavi dal mazzo: le chiavi di metallo possono disturbare il segnale.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><p class="index" style="margin:0">Fatto a mano — Delft → Italia — Natale 2026</p></div>
+</footer>
+
+<script>
+{
+  // Chi vede quali foto: pranzo (famiglia di Teresa), cena (famiglia di Fabio), Simone entrambi.
+  const lati = {
+    teresa: ["pranzo"], leandro: ["pranzo"],
+    fabio: ["cena"], floriana: ["cena"], pierfranco: ["cena"], erika: ["cena"], giuseppe: ["cena"], edoardo: ["cena"],
+    simone: ["pranzo", "cena"]
+  };
+  // Foto: file della pagina in foto/pranzo e foto/cena. { src, didascalia }
+  const FOTO = {
+    pranzo: [],
+    cena: []
+  };
+  // Messaggi: cena = Famiglia Belloni (lato di papà), pranzo = Banda dei Ciaparat (lato di mamma)
+  const comune = `<p>Il chip dentro il portachiavi adesso è tuo. Ci puoi salvare quello che vuoi e cambiarlo tutte le volte che vuoi: più in basso ti spiego come.</p>`;
+  const forte = `<p class="forte">La famiglia viene prima di tutto.<br>La famiglia è per sempre.</p>`;
+  const MESSAGGI = {
+    cena: `<p class="index">Alla Famiglia Belloni</p>
+      <p>Quest'anno i regali li ho fatti con le mie mani: li ho disegnati e stampati uno per uno, ognuno col vostro nome sopra.</p>
+      <p>Vivere lontano per qualche anno mi ha insegnato una cosa che prima davo per scontata. Da qui mi mancano le cose piccole: le cene di Natale che finiscono tardi, le battute di sempre, le voci di tutti che si accavallano a tavola. Ed è proprio quando ti mancano che capisci quanto contano.</p>
+      ${forte}
+      ${comune}
+      <p>Buon Natale, Belloni. Vi voglio bene.</p>`,
+    pranzo: `<p class="index">Alla Banda dei Ciaparat</p>
+      <p>Quest'anno i regali li ho fatti con le mie mani: li ho disegnati e stampati uno per uno, ognuno col vostro nome sopra.</p>
+      <p>Vivere lontano per qualche anno mi ha insegnato una cosa che prima davo per scontata. Da qui mi mancano le cose piccole: i pranzi di Natale che non finiscono mai, le battute di sempre, le voci di tutti che si accavallano a tavola. Ed è proprio quando ti mancano che capisci quanto contano.</p>
+      ${forte}
+      ${comune}
+      <p>Buon Natale, Ciaparat. Vi voglio bene.</p>`,
+    simone: `<p class="index">A mio fratello</p>
+      <p>Quest'anno i regali li ho fatti con le mie mani: li ho disegnati e stampati uno per uno, ognuno col vostro nome sopra.</p>
+      <p>Tu lo sai meglio di chiunque: il nostro Natale vale doppio. A pranzo con la Banda dei Ciaparat, a cena con la Famiglia Belloni, e noi due sempre in mezzo, da una tavola all'altra.</p>
+      <p>Vivere lontano per qualche anno mi ha fatto capire quanto valgono quei giorni. Da qui mi mancano le cose piccole, e sono proprio quelle che contano.</p>
+      ${forte}
+      ${comune}
+      <p>Buon Natale, fratello. Ti voglio bene.</p>`,
+    tutti: `<p class="index">Un messaggio</p>
+      <p>Quest'anno i regali li ho fatti con le mie mani: li ho disegnati e stampati uno per uno, ognuno col vostro nome sopra.</p>
+      <p>Vivere lontano per qualche anno mi ha insegnato una cosa che prima davo per scontata. Da qui mi mancano le cose piccole: le tavole lunghe, le battute di sempre, le voci di tutti che si accavallano. Ed è proprio quando ti mancano che capisci quanto contano.</p>
+      ${forte}
+      ${comune}
+      <p>Buon Natale. Vi voglio bene.</p>`
+  };
+  const disegnaMessaggio = (chi) => {
+    const chiave = chi === "simone" ? "simone" : chi ? lati[chi][0] : "tutti";
+    document.getElementById("messaggio").innerHTML = MESSAGGI[chiave] + `<p class="firma">Marco</p>`;
+  };
+  const titoli = { pranzo: "A pranzo con la Banda dei Ciaparat", cena: "A cena con la Famiglia Belloni" };
+  const segnaposto = '<div class="foto"><span class="index">Foto in arrivo</span></div>';
+
+  const disegnaFoto = (chi) => {
+    const elenco = chi ? lati[chi] : ["pranzo", "cena"];
+    document.getElementById("gruppi").innerHTML = elenco.map(l => {
+      const foto = FOTO[l];
+      const celle = foto.length
+        ? foto.map(f => `<figure><div class="foto"><img src="${f.src}" alt="${f.didascalia}" loading="lazy"></div><figcaption class="index">${f.didascalia}</figcaption></figure>`).join("")
+        : segnaposto.repeat(3);
+      return `<div class="gruppo">${elenco.length > 1 ? `<h3>${titoli[l]}</h3>` : ""}<div class="griglia">${celle}</div></div>`;
+    }).join("");
+  };
+
+  const adatta = (t) => {           // il nome deve stare dentro il portachiavi
+    t.setAttribute("font-size", 66);
+    const max = 330, w = t.getComputedTextLength();
+    if (w > max) t.setAttribute("font-size", Math.floor(66 * max / w));
+  };
+
+  const mostra = () => {
+    const h = decodeURIComponent((location.hash || "").slice(1)).toLowerCase().trim();
+    const chi = lati[h] ? h : "";
+    const t = document.getElementById("tagnome");
+    t.textContent = chi || "buon natale";
+    const nomeTitolo = chi ? chi[0].toUpperCase() + chi.slice(1) : "";
+    document.getElementById("titolo").textContent = chi ? `Buon Natale, ${nomeTitolo}.` : "Buon Natale.";
+    document.title = chi ? `Buon Natale, ${nomeTitolo}` : "Buon Natale";
+    disegnaFoto(chi);
+    disegnaMessaggio(chi);
+    adatta(t);
+  };
+
+  mostra();
+  addEventListener("hashchange", mostra);
+  if (document.fonts) document.fonts.ready.then(() => adatta(document.getElementById("tagnome")));
+}
+</script>
+</body>
+</html>
